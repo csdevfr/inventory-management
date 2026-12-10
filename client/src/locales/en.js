@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,14 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet.',
+      loadError: 'Failed to load submitted orders',
+      submittedAt: 'Submitted',
+      leadTime: 'Lead Time',
+      days: '{days} days'
+    },
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -206,7 +215,40 @@ export default {
     backordered: 'Backordered',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
-    adequate: 'Adequate'
+    adequate: 'Adequate',
+    submitted: 'Submitted'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan a restock within your budget, prioritized by demand',
+    budget: 'Budget',
+    budgetLabel: 'Restocking budget',
+    recommendations: 'Recommended Items',
+    summary: 'Summary',
+    totalCost: 'Total Cost',
+    remaining: 'Remaining Budget',
+    coverage: 'Full Restock Coverage',
+    coverageDetail: '{percent}% of {full}',
+    partial: 'Partial',
+    empty: 'No items fit within this budget. Increase the budget to see recommendations.',
+    loadError: 'Failed to load recommendations',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    orderSuccess: 'Order {orderNumber} submitted. Expected delivery: {date}.',
+    orderError: 'Failed to place order',
+    viewOrders: 'View submitted orders',
+    leadTimeDays: '{days} days',
+    table: {
+      item: 'Item',
+      sku: 'SKU',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    }
   },
 
   // Trends
